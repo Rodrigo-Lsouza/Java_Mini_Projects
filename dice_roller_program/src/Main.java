@@ -35,42 +35,42 @@ public class Main {
                |   ●   |
                |       |
                 -------
-                """;
+               """;
         String dice2 = """
                 -------
                | ●     |
                |       |
                |     ● |
                 -------
-                """;
+               """;
         String dice3 = """
                 -------
                | ●     |
                |   ●   |
                |     ● |
                 -------
-                """;
+               """;
         String dice4 = """
                 -------
                | ●   ● |
                |       |
                | ●   ● |
                 -------
-                """;
+               """;
         String dice5 = """
                 -------
                | ●   ● |
                |   ●   |
                | ●   ● |
                 -------
-                """;
+               """;
         String dice6 = """
                 -------
                | ●   ● |
                | ●   ● |
                | ●   ● |
                 -------
-                """;
+               """;
         switch (roll){
             case 1 -> System.out.println(dice1);
             case 2 -> System.out.println(dice2);

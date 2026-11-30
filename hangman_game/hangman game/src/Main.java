@@ -3,7 +3,6 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Locale;
 import java.util.Random;
 import java.util.Scanner;
 
@@ -57,7 +56,7 @@ public class Main {
             char guess = sc.next().toLowerCase().charAt(0);
 
             if(word.indexOf(guess) >= 0){
-                System.out.println("");
+                System.out.println(" ");
                 for (int i = 0; i < word.length(); i++){
                     if(word.charAt(i) == guess){
                         wordState.set(i, guess);

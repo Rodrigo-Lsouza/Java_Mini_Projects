@@ -39,7 +39,7 @@ public class Main {
             else {
                 System.out.println("Wrong!");
             }
-        };
+        }
         System.out.println("Your final score is: " + score + "out of " + questions.length);
 
         //  Get guess from user

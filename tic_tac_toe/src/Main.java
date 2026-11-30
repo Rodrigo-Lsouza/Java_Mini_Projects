@@ -120,10 +120,7 @@ public class Main {
             return true;
         }
 
-        if (game[0][2].equals(player) && game[1][1].equals(player) && game[2][0].equals(player)) {
-            return true;
-        }
-        return false;
+        return game[0][2].equals(player) && game[1][1].equals(player) && game[2][0].equals(player);
     }
 
     // Print game

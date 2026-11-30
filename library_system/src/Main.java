@@ -1,12 +1,9 @@
-import Entities.Books;
 import Entities.Historical;
 import Entities.HistoryEntry;
 import Entities.User;
 import Enums.Status;
 import UI.Menu;
 
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -16,8 +13,6 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
         Locale.setDefault(Locale.US);
-
-        DateTimeFormatter fmt = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
         boolean running = true;
 

@@ -62,7 +62,7 @@ public class Main {
     }
     static void printRow(String[] row){
         System.out.println("**************");
-        System.out.println("" + String.join(" | ", row));
+        System.out.println(" " + String.join(" | ", row));
         System.out.println("**************");
     }
     static int getPayout(String[] row, int bet){
